@@ -3,7 +3,7 @@
 ## Vorbereitung
 Repo klonen und in VS Code öffnen:
 ```bash
-git clone https://github.com/xIssey/git-schulung.git
+git clone https://github.com/isist94/git-schulung.git
 ```
 Dann in VS Code: File → Open Folder → Ordner `git-schulung` auswählen.  
 Terminal öffnen mit `Strg + ö`, dann prüfen:
