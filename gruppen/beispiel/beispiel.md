@@ -1,0 +1,6 @@
+# Mein Eintrag
+
+- **Name:** Vorname Nachname
+- **Lieblingstool:** z.B. VS Code, IntelliJ, ...
+- **Fun Fact:** ...
+- **Git-Erfahrung vorher:** keine / ein bisschen / schon öfter genutzt
