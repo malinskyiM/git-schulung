@@ -1,0 +1,34 @@
+name: Just For Fun 🎉
+
+# This workflow does absolutely nothing useful. It exists purely for vibes.
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  vibes:
+    name: Spread Good Vibes
+    runs-on: ubuntu-latest
+    steps:
+      - name: Greet the universe
+        run: echo "👋 Hello, universe! This action does nothing useful."
+
+      - name: Roll a dice
+        run: |
+          DICE=$(( (RANDOM % 6) + 1 ))
+          echo "🎲 You rolled a $DICE!"
+
+      - name: Tell a joke
+        run: |
+          echo "❓ Why do programmers prefer dark mode?"
+          echo "💡 Because light attracts bugs!"
+
+      - name: ASCII celebration
+        run: |
+          echo "   \\(^_^)/   "
+          echo "  Yay, CI ran! "
+          echo "   /     \\    "
+
+      - name: Conclude
+        run: echo "✅ Successfully accomplished nothing. Have a great day!"
